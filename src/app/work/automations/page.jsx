@@ -66,6 +66,11 @@ export default function AutomationsPage() {
                 style={{ transitionDelay: `${0.2 + index * 0.12}s` }}
               >
                 <div className="relative h-80 w-full overflow-hidden bg-[#f4f1ec]">
+                  {item.isDemo && (
+                    <span className="absolute top-3 left-3 z-10 rounded-md bg-black/80 px-2.5 py-1 text-xs font-medium tracking-wide text-white">
+                      {text.demoBadge}
+                    </span>
+                  )}
                   {item.cover ? (
                     <Image
                       src={item.cover}
@@ -75,10 +80,13 @@ export default function AutomationsPage() {
                       sizes="(max-width: 768px) 100vw, 33vw"
                     />
                   ) : (
-                    <div className="absolute inset-0 flex items-center justify-center">
+                    <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 px-6 text-center">
                       <span className="font-mono text-sm tracking-[0.25em] uppercase text-black/25">
-                        01
+                        {String(index + 1).padStart(2, '0')}
                       </span>
+                      <p className="text-base sm:text-lg font-semibold text-black/55 leading-snug">
+                        {card.client}
+                      </p>
                     </div>
                   )}
                 </div>
@@ -87,9 +95,14 @@ export default function AutomationsPage() {
                   <h2 className="text-xl sm:text-2xl font-bold text-black mb-2 break-words">
                     {card.client}
                   </h2>
-                  <p className="text-lg mb-4 font-bold bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent">
+                  <p className="text-lg mb-3 font-bold bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent">
                     {card.business}
                   </p>
+                  {card.resultLine && (
+                    <p className="text-sm sm:text-base text-gray-600 leading-relaxed mb-4">
+                      {card.resultLine}
+                    </p>
+                  )}
                   <span className="inline-block text-blue-600 group-hover:text-blue-800 font-medium text-lg transition-colors">
                     {text.seeCase}
                   </span>
@@ -99,9 +112,41 @@ export default function AutomationsPage() {
           })}
         </div>
 
+        <section
+          className={`mt-16 md:mt-20 max-w-4xl mx-auto hero-enter ${mounted ? 'hero-enter-active' : ''}`}
+          style={{ transitionDelay: `${0.2 + cases.length * 0.12}s` }}
+        >
+          <div className="text-center mb-8 sm:mb-10">
+            <h2 className="text-2xl sm:text-3xl font-bold text-black">
+              {text.offersTitle}
+            </h2>
+            <p className="mt-3 text-gray-600 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto">
+              {text.offersText}
+            </p>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 sm:gap-6">
+            {text.offers.map((offer, index) => (
+              <div
+                key={offer.title}
+                className="border-t border-gray-200 pt-4"
+              >
+                <p className="font-mono text-xs tracking-[0.2em] uppercase text-black/40 mb-2">
+                  0{index + 1}
+                </p>
+                <h3 className="text-lg sm:text-xl font-bold text-black">
+                  {offer.title}
+                </h3>
+                <p className="mt-1 text-gray-600 text-sm sm:text-base leading-relaxed">
+                  {offer.detail}
+                </p>
+              </div>
+            ))}
+          </div>
+        </section>
+
         <div
           className={`mt-16 md:mt-20 max-w-2xl mx-auto text-center border-t border-gray-200 pt-12 hero-enter ${mounted ? 'hero-enter-active' : ''}`}
-          style={{ transitionDelay: `${0.2 + cases.length * 0.12}s` }}
+          style={{ transitionDelay: `${0.35 + cases.length * 0.12}s` }}
         >
           <h2 className="text-2xl sm:text-3xl font-bold text-black">
             {text.moreInfoTitle}

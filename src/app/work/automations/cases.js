@@ -11,24 +11,78 @@ export const ui = {
     seeCase: 'Ver caso →',
     viewFull: 'Ver completo',
     close: 'Cerrar',
+    demoBadge: 'Ejemplo / demo',
+    resultPrefix: 'Resultado',
+    offersTitle: 'Qué puedo hacer por tu negocio',
+    offersText:
+      'Paquetes claros, en lenguaje de negocio. El alcance y el precio los afinamos en la conversación.',
+    offers: [
+      {
+        title: 'Cotizador que guarda cada solicitud',
+        detail:
+          'Tu cliente pide por formulario o WhatsApp y la solicitud queda ordenada en una hoja, lista para responder.',
+      },
+      {
+        title: 'Pedidos por WhatsApp ordenados',
+        detail:
+          'Dejas de copiar mensajes a mano: cada pedido entra con producto, cantidad y estado.',
+      },
+      {
+        title: 'Reporte semanal automático',
+        detail:
+          'Un resumen que llega solo: ventas, pendientes o lo que midas cada semana.',
+      },
+      {
+        title: 'Organización de fotos o archivos',
+        detail:
+          'Renombrar, agrupar y dejar listos lotes que hoy te consumen horas.',
+      },
+    ],
     moreInfoTitle: '¿Quieres algo parecido?',
     moreInfoText:
-      'Cuéntame qué proceso quieres automatizar y te oriento sobre opciones y alcance.',
-    moreInfoCta: 'Quiero más información',
+      'Dime qué tarea quieres automatizar. Te cuento cómo trabajo y qué tendría sentido en tu caso.',
+    moreInfoCta: 'Escribir por WhatsApp',
     whatsappMessage:
-      'Hola! Vi la sección de Automatizaciones y quisiera más información.',
+      'Hola, vi tus automatizaciones. Quiero automatizar [tarea]. ¿Me cuentas cómo trabajas?',
   },
   en: {
     title: 'Automations',
     seeCase: 'See case →',
     viewFull: 'View full',
     close: 'Close',
+    demoBadge: 'Example / demo',
+    resultPrefix: 'Result',
+    offersTitle: 'What I can do for your business',
+    offersText:
+      'Clear packages, in business language. Scope and pricing are refined in the conversation.',
+    offers: [
+      {
+        title: 'Quote form that saves every request',
+        detail:
+          'Your client asks via form or WhatsApp and the request lands in a sheet, ready to answer.',
+      },
+      {
+        title: 'WhatsApp orders, sorted',
+        detail:
+          'Stop copying messages by hand: each order comes in with product, quantity, and status.',
+      },
+      {
+        title: 'Automatic weekly report',
+        detail:
+          'A summary that arrives on its own: sales, pending items, or whatever you track each week.',
+      },
+      {
+        title: 'Photo or file organization',
+        detail:
+          'Rename, group, and prepare batches that currently eat hours of your week.',
+      },
+    ],
     moreInfoTitle: 'Want something like this?',
     moreInfoText:
-      'Tell me which process you want to automate and I will help with options and scope.',
-    moreInfoCta: 'I want more information',
+      'Tell me which task you want to automate. I will explain how I work and what fits your case.',
+    moreInfoCta: 'Message on WhatsApp',
     whatsappMessage:
-      'Hi! I saw the Automations section and I would like more information.',
+      'Hi, I saw your automations. I want to automate [task]. Can you tell me how you work?',
   },
 };
 
@@ -45,15 +99,16 @@ export const cases = [
     es: {
       client: 'Entrega de catálogo',
       business: 'Renombrado de fotos',
-      caseLabel: 'El caso',
+      resultLine: 'Antes: horas renombrando a mano. Ahora: minutos por lote.',
+      caseLabel: 'Problema',
       caseText:
         'Cada semana hay que renombrar más de mil fotos de catálogo, y se hace a mano, una por una. Salen de edición con el nombre de la cámara, todas juntas en una carpeta. Alguien abre el Excel, busca el producto, escribe el código del cliente, elige la línea y mueve el archivo a su carpeta.',
-      solutionLabel: 'La solución',
+      solutionLabel: 'Solución',
       solutionText:
         'La herramienta lee ese Excel. Cruza cada archivo con su producto, cambia IMG_2995 por el código final y lo mueve a la carpeta de su línea. El lote queda ordenado y listo para enviar, sin abrir foto por foto.',
-      gainsLabel: 'Mejoras',
+      gainsLabel: 'Resultado',
       gainsText:
-        'El renombrado es más rápido y deja menos errores de tipeo, porque el código ya no se escribe a mano. El tiempo que antes se iba en mil nombres queda para organizar el lote y revisar que cada línea esté completa.',
+        'De horas de renombrado manual a minutos por lote. Menos errores de tipeo, porque el código ya no se escribe a mano. El tiempo que antes se iba en mil nombres queda para organizar el envío y revisar que cada línea esté completa.',
       steps: [
         {
           name: 'Excel',
@@ -94,15 +149,16 @@ export const cases = [
     en: {
       client: 'Catalog delivery',
       business: 'Photo renaming',
-      caseLabel: 'The case',
+      resultLine: 'Before: hours renaming by hand. Now: minutes per batch.',
+      caseLabel: 'Problem',
       caseText:
         'More than a thousand catalog photos have to be renamed every week, and it is done by hand, one by one. They leave editing with the camera filename, all in one folder. Someone opens the spreadsheet, finds the product, types the client code, picks the line, and moves the file into its folder.',
-      solutionLabel: 'The solution',
+      solutionLabel: 'Solution',
       solutionText:
         'The tool reads that spreadsheet. It matches each file to its product, turns IMG_2995 into the final code, and moves it into the folder for its line. The batch leaves sorted and ready to send, without opening photo after photo.',
-      gainsLabel: 'Improvements',
+      gainsLabel: 'Result',
       gainsText:
-        'Renaming is faster, with fewer typing mistakes, because the code is no longer written by hand. The time that used to go into a thousand names is free for organizing the batch and checking that each line is complete.',
+        'From hours of manual renaming to minutes per batch. Fewer typing mistakes, because the code is no longer written by hand. The time that used to go into a thousand names is free for organizing the delivery and checking that each line is complete.',
       steps: [
         {
           name: 'Excel',
@@ -151,15 +207,16 @@ export const cases = [
     es: {
       client: 'Anotación en Excel',
       business: 'Google Sheets',
-      caseLabel: 'El caso',
+      resultLine: 'Antes: celda a celda. Ahora: buscar, completar y guardar en un panel.',
+      caseLabel: 'Problema',
       caseText:
         'Llenar un listado a mano mientras se trabaja es lento: buscar el producto, saltar de celda en celda, escribir códigos, cantidades y comentarios, y no perder el hilo. Un error de tipeo o una fila equivocada se nota tarde. Este caso es un asistente de fotografía en Google Sheets: durante la sesión hay que anotar, por cada producto, el surtido y los números de foto, sin pelearse con la hoja.',
-      solutionLabel: 'La solución',
+      solutionLabel: 'Solución',
       solutionText:
         'Un panel lateral en Sheets. Se escribe una parte del código (últimos 4 a 6 dígitos, o un código con letras), se busca en las columnas A, B y C, se elige el producto y se guarda surtido, fotos consecutivas o sueltas, y el comentario. La fila se marca y la referencia de la última foto sigue lista para el siguiente.',
-      gainsLabel: 'Mejoras',
+      gainsLabel: 'Resultado',
       gainsText:
-        'La anotación queda en el panel, no en celdas sueltas. Hay menos errores de tipeo, menos tiempo perdido buscando filas, y más atención en lo que se está registrando —en este caso, la sesión de fotos.',
+        'La anotación deja de ser un pelea con celdas sueltas. Menos errores de tipeo, menos tiempo buscando filas, y más atención en la sesión. De “parar a escribir en la hoja” a registrar y seguir.',
       steps: [
         {
           name: 'Buscar',
@@ -190,15 +247,16 @@ export const cases = [
     en: {
       client: 'Excel annotation',
       business: 'Google Sheets',
-      caseLabel: 'The case',
+      resultLine: 'Before: cell by cell. Now: search, fill, and save in a panel.',
+      caseLabel: 'Problem',
       caseText:
         'Filling a spreadsheet by hand while you work is slow: find the product, jump cell to cell, type codes, quantities, and comments, and try not to lose your place. A typing mistake or the wrong row shows up late. This case is a photography assistant in Google Sheets: during the shoot you have to log, for each product, the assortment and the photo numbers, without fighting the sheet.',
-      solutionLabel: 'The solution',
+      solutionLabel: 'Solution',
       solutionText:
         'A sidebar panel in Sheets. You type part of the code (last 4 to 6 digits, or a code with letters), search columns A, B, and C, pick the product, and save assortment, consecutive or specific photo numbers, and the comment. The row is marked and the last photo reference stays ready for the next one.',
-      gainsLabel: 'Improvements',
+      gainsLabel: 'Result',
       gainsText:
-        'Logging stays in the panel, not in scattered cells. There are fewer typing mistakes, less time spent hunting for rows, and more attention on what is being recorded —in this case, the photo session.',
+        'Logging stops being a fight with scattered cells. Fewer typing mistakes, less time hunting for rows, and more attention on the session. From “stop to type in the sheet” to log and keep going.',
       steps: [
         {
           name: 'Search',
@@ -240,35 +298,34 @@ export const cases = [
       { src: '/automatizaciones/panel-d/login.png', id: 'login' },
     ],
     es: {
-      client: 'Expedientes multiempresa',
-      business: 'Procesos, documentos y acceso',
-      caseLabel: 'El caso',
+      client: 'Panel de procesos',
+      business: 'Seguimiento y documentos',
+      resultLine: 'Antes: carpetas y mensajes sueltos. Ahora: estado y archivos en un solo panel.',
+      caseLabel: 'Problema',
       caseText:
-        'Había que llevar procesos y documentos de varias empresas a la vez: contratos, pólizas, facturas, actas y certificados, cada uno con su estado. El seguimiento se repartía entre carpetas, hojas y mensajes. Saber qué faltaba en un expediente, o pasar de una empresa a otra sin perder el hilo, costaba tiempo y dejaba huecos.',
-      solutionLabel: 'La solución',
+        'Había que llevar varios procesos a la vez: cada uno con documentos (contratos, facturas, actas) y un estado. El seguimiento vivía entre carpetas, hojas y mensajes. Saber qué faltaba, o cambiar de contexto sin perder el hilo, costaba tiempo y dejaba huecos.',
+      solutionLabel: 'Solución',
       solutionText: [
-        'Un solo panel web (y móvil) para varias empresas',
+        'Un solo panel web (y móvil) para varios contextos de trabajo',
         'Vista general con totales, estados, búsqueda y filtros',
         'Detalle de cada proceso con cambio de estado',
         'Carpetas de documentos por tipo',
         'Vista previa de PDF, Word o Excel en el panel',
         'Subida de varios archivos a la vez',
         'Compartir directo por email, WhatsApp u otros canales',
-        'Login seguro con expiración de sesión por tiempo',
-        'Cambio de empresa sin salir del flujo',
+        'Login con expiración de sesión por tiempo',
       ],
-      gainsLabel: 'Mejoras',
+      gainsLabel: 'Resultado',
       gainsText: [
-        'Una herramienta para varias empresas, no carpetas sueltas',
+        'Una herramienta central en lugar de carpetas sueltas',
         'Estado y documentos visibles de un vistazo, en escritorio y móvil',
         'Revisar archivos sin tener que descargarlos',
         'Más control sobre lo cerrado, en curso o incompleto',
-        'Acceso acotado por sesión',
       ],
       steps: [
         {
           name: 'Vista general',
-          detail: 'Totales, montos, estados y listado de procesos por empresa',
+          detail: 'Totales, estados y listado de procesos',
         },
         {
           name: 'Documentos',
@@ -276,41 +333,40 @@ export const cases = [
         },
         {
           name: 'Acceso',
-          detail: 'Login seguro con expiración de sesión por tiempo',
+          detail: 'Login con expiración de sesión por tiempo',
         },
       ],
       screens: {},
     },
     en: {
-      client: 'Multi-company case files',
-      business: 'Processes, documents & access',
-      caseLabel: 'The case',
+      client: 'Process panel',
+      business: 'Tracking & documents',
+      resultLine: 'Before: folders and scattered messages. Now: status and files in one panel.',
+      caseLabel: 'Problem',
       caseText:
-        'Processes and documents for several companies had to be tracked at once: contracts, policies, invoices, minutes, and certificates, each with its own status. Follow-up lived across folders, sheets, and messages. Knowing what was missing in a file, or switching companies without losing the thread, took time and left gaps.',
-      solutionLabel: 'The solution',
+        'Several processes had to be tracked at once: each with documents (contracts, invoices, minutes) and a status. Follow-up lived across folders, sheets, and messages. Knowing what was missing, or switching context without losing the thread, took time and left gaps.',
+      solutionLabel: 'Solution',
       solutionText: [
-        'One web panel (and mobile) for several companies',
+        'One web panel (and mobile) for several work contexts',
         'Overview with totals, statuses, search, and filters',
         'Process detail with status changes',
         'Document folders by type',
         'In-panel preview of PDF, Word, or Excel',
         'Upload several files at once',
         'Share directly by email, WhatsApp, or other channels',
-        'Secure login with timed session expiration',
-        'Switch companies without leaving the workflow',
+        'Login with timed session expiration',
       ],
-      gainsLabel: 'Improvements',
+      gainsLabel: 'Result',
       gainsText: [
-        'One tool for several companies, not scattered folders',
+        'One central tool instead of scattered folders',
         'Status and documents visible at a glance, on desktop and mobile',
         'Review files without downloading them',
         'More control over what is closed, in progress, or incomplete',
-        'Access bounded by session',
       ],
       steps: [
         {
           name: 'Overview',
-          detail: 'Totals, amounts, statuses, and process list per company',
+          detail: 'Totals, statuses, and process list',
         },
         {
           name: 'Documents',
@@ -318,7 +374,135 @@ export const cases = [
         },
         {
           name: 'Access',
-          detail: 'Secure login with timed session expiration',
+          detail: 'Login with timed session expiration',
+        },
+      ],
+      screens: {},
+    },
+  },
+  {
+    slug: 'cotizador-eventos-demo',
+    isDemo: true,
+    cover: null,
+    photos: [],
+    es: {
+      client: 'Cotizador para eventos',
+      business: 'Formulario → hoja ordenada',
+      resultLine: 'Antes: cotizar por chat suelto. Ahora: cada solicitud queda registrada.',
+      caseLabel: 'Problema',
+      caseText:
+        'Un negocio de eventos recibe pedidos por WhatsApp o Instagram: fecha, lugar, tipo de evento y presupuesto. Las solicitudes se pierden entre mensajes, se repiten preguntas y cuesta saber cuáles siguen pendientes.',
+      solutionLabel: 'Solución',
+      solutionText:
+        'Un formulario simple (o un flujo desde WhatsApp) que guarda cada solicitud en una hoja: contacto, fecha, tipo de evento, invitados y notas. Opcional: aviso cuando entra una nueva cotización.',
+      gainsLabel: 'Resultado',
+      gainsText:
+        'De “buscar en el chat” a una lista clara de solicitudes. Menos idas y vueltas, y más fácil priorizar qué responder primero. Este caso es un ejemplo / demo, no un cliente real.',
+      steps: [
+        {
+          name: 'Entrada',
+          detail: 'Formulario o mensaje con los datos del evento',
+        },
+        {
+          name: 'Registro',
+          detail: 'Todo queda en una hoja, una fila por solicitud',
+        },
+        {
+          name: 'Seguimiento',
+          detail: 'Pendiente, respondido o cerrado, sin perder el hilo',
+        },
+      ],
+      screens: {},
+    },
+    en: {
+      client: 'Event quote intake',
+      business: 'Form → sorted sheet',
+      resultLine: 'Before: quoting in scattered chats. Now: every request is logged.',
+      caseLabel: 'Problem',
+      caseText:
+        'An events business gets requests via WhatsApp or Instagram: date, venue, event type, and budget. Requests get lost in messages, questions are repeated, and it is hard to know what is still pending.',
+      solutionLabel: 'Solution',
+      solutionText:
+        'A simple form (or a WhatsApp flow) that saves each request to a sheet: contact, date, event type, guests, and notes. Optional: a ping when a new quote request arrives.',
+      gainsLabel: 'Result',
+      gainsText:
+        'From “search the chat” to a clear list of requests. Fewer back-and-forths, and easier prioritization. This case is an example / demo, not a real client.',
+      steps: [
+        {
+          name: 'Intake',
+          detail: 'Form or message with the event details',
+        },
+        {
+          name: 'Log',
+          detail: 'Everything lands in a sheet, one row per request',
+        },
+        {
+          name: 'Follow-up',
+          detail: 'Pending, answered, or closed — without losing the thread',
+        },
+      ],
+      screens: {},
+    },
+  },
+  {
+    slug: 'pedidos-whatsapp-demo',
+    isDemo: true,
+    cover: null,
+    photos: [],
+    es: {
+      client: 'Pedidos por WhatsApp',
+      business: 'Tienda / catálogo pequeño',
+      resultLine: 'Antes: copiar pedidos a mano. Ahora: lista con producto, cantidad y estado.',
+      caseLabel: 'Problema',
+      caseText:
+        'Una tienda recibe pedidos por WhatsApp: “2 de este, 1 de aquel”. Alguien copia a una hoja o anota en papel. Se mezclan conversaciones, faltan datos y al final del día no está claro qué salió y qué quedó pendiente.',
+      solutionLabel: 'Solución',
+      solutionText:
+        'Un flujo que toma el pedido (formulario corto o mensaje guiado) y lo registra con producto, cantidad, cliente y estado. La tienda ve una lista del día en lugar de rebuscar en el chat.',
+      gainsLabel: 'Resultado',
+      gainsText:
+        'De horas armando el listado a una vista ordenada de pedidos. Menos olvidos y más claro qué preparar o despachar. Este caso es un ejemplo / demo, no un cliente real.',
+      steps: [
+        {
+          name: 'Pedido',
+          detail: 'El cliente envía producto y cantidad de forma guiada',
+        },
+        {
+          name: 'Lista',
+          detail: 'Cada pedido aparece con estado: nuevo, en prep o listo',
+        },
+        {
+          name: 'Cierre',
+          detail: 'Al final del día sabes qué salió y qué falta',
+        },
+      ],
+      screens: {},
+    },
+    en: {
+      client: 'WhatsApp orders',
+      business: 'Shop / small catalog',
+      resultLine: 'Before: copying orders by hand. Now: a list with product, qty, and status.',
+      caseLabel: 'Problem',
+      caseText:
+        'A shop gets orders on WhatsApp: “2 of this, 1 of that.” Someone copies them into a sheet or onto paper. Conversations mix, details go missing, and by end of day it is unclear what shipped and what is still open.',
+      solutionLabel: 'Solution',
+      solutionText:
+        'A flow that takes the order (short form or guided message) and logs product, quantity, customer, and status. The shop sees a daily list instead of digging through chat.',
+      gainsLabel: 'Result',
+      gainsText:
+        'From hours building the list to an ordered view of orders. Fewer misses and a clearer prep/dispatch plan. This case is an example / demo, not a real client.',
+      steps: [
+        {
+          name: 'Order',
+          detail: 'The customer sends product and quantity in a guided way',
+        },
+        {
+          name: 'List',
+          detail: 'Each order shows with status: new, prep, or ready',
+        },
+        {
+          name: 'Close',
+          detail: 'By end of day you know what went out and what is left',
         },
       ],
       screens: {},

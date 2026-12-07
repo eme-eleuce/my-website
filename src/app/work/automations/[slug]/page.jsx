@@ -319,10 +319,20 @@ export default function AutomationCasePage() {
           <div
             className={`px-4 sm:px-6 md:px-8 pt-6 sm:pt-8 text-center hero-enter hero-enter-delay-1 ${mounted ? 'hero-enter-active' : ''}`}
           >
+            {item.isDemo && (
+              <p className="mb-3 inline-block rounded-md bg-black/80 px-2.5 py-1 text-xs font-medium tracking-wide text-white">
+                {labels.demoBadge}
+              </p>
+            )}
             <h2 className="text-xl sm:text-2xl font-bold text-black mb-2">{text.client}</h2>
-            <p className="text-base sm:text-lg mb-6 sm:mb-8 font-bold bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent">
+            <p className="text-base sm:text-lg mb-3 font-bold bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent">
               {text.business}
             </p>
+            {text.resultLine && (
+              <p className="max-w-2xl mx-auto mb-6 sm:mb-8 text-sm sm:text-base text-gray-600 leading-relaxed">
+                {text.resultLine}
+              </p>
+            )}
             <div className="max-w-3xl mx-auto text-left space-y-5 sm:space-y-6">
               <div
                 className={`hero-enter hero-enter-delay-2 ${mounted ? 'hero-enter-active' : ''}`}
@@ -381,6 +391,22 @@ export default function AutomationCasePage() {
                   visible={mounted}
                 />
               ))}
+            </div>
+          )}
+
+          {item.isDemo && item.photos.length === 0 && !item.phone && (
+            <div
+              className={`mx-4 sm:mx-6 md:mx-8 mt-6 mb-2 rounded-lg bg-[#f4f1ec] px-5 py-8 text-center hero-enter ${mounted ? 'hero-enter-active' : ''}`}
+              style={{ transitionDelay: '0.45s' }}
+            >
+              <p className="font-mono text-xs tracking-[0.2em] uppercase text-black/40 mb-2">
+                {labels.demoBadge}
+              </p>
+              <p className="text-gray-600 text-sm sm:text-base leading-relaxed max-w-xl mx-auto">
+                {language === 'es'
+                  ? 'Sin capturas de cliente real: este flujo es un ejemplo para que veas cómo se plantea el problema, la solución y el resultado.'
+                  : 'No real-client screenshots: this flow is an example so you can see how the problem, solution, and result are framed.'}
+              </p>
             </div>
           )}
 
